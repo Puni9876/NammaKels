@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_green">#106346</color>
+    <color name="brand_green_dark">#0A422F</color>
+    <color name="brand_green_light">#E1F5ED</color>
+    <color name="text_grey">#666666</color>
+    <color name="divider_grey">#EEEEEE</color>
+    <color name="bg_light">#FAFAFA</color>
+    <color name="status_green">#4CAF50</color>
+    <color name="status_yellow">#FFC107</color>
+    <color name="status_red">#F44336</color>
+    <color name="brand_orange">#FF9800</color>
+    <color name="brand_orange_light">#FFF3E0</color>
+</resources>
